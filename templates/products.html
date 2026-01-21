@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+</head>
+<body>
+<h2>Product List</h2>
+
+{% for product in products %}
+<p>
+    {{ product.name }} - ₹{{ product.price }}
+    <a href="/order/{{ product.id }}/">Order</a>
+</p>
+{% endfor %}
+
+</body>
+</html>
